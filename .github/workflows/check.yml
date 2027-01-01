@@ -1,0 +1,11 @@
+name: Check my files
+
+on: push
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - name: Look for Hello
+        run: grep "Hello" greeting.txt
